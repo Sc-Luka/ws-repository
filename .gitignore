@@ -1,6 +1,17 @@
-# Python
-__pycache__/*
+# Database & Local Data Files
+*.db
+*.json
+
+# Python Environment & Cache
+__pycache__/
 *.pyc
 *.pyo
-*.pyd
-*.json
+.venv/
+env/
+venv/
+
+# Testing & Tools Caches
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
